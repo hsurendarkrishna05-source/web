@@ -1,0 +1,254 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  font-family: "poppins",sans-serif;
+  color: white;
+}
+
+#header{
+    
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.logo{
+    font-size: 28px;
+    cursor: pointer;
+    color: #32353a;
+      
+}
+.menus{
+    display: flex;
+     
+}
+.menu{
+      list-style: none;
+      
+}
+.menuname{
+     text-decoration: none;
+     margin-right: 30px;
+     font-size: 18px;
+     color: black;
+}
+.active{
+    color: #5d57f4;
+}
+.btn{
+    background: #5d57f4;
+    height: 50;
+    width: 160;
+    font-weight: 600;
+    border-radius: 10px;
+    border:0;
+    cursor: pointer;
+}
+.menuname:hover{
+    color: #47b2e4;
+}
+.btn:hover{
+    background: white;
+    color: #023b6d;
+}
+#banner{
+    
+   height: 600px;
+    display: flex;
+    padding: 10px 60px;
+}
+.bbox{
+    height:500px;
+    flex: 1;
+   
+}
+.left{
+
+}
+.right{
+
+}
+.bimg{
+      height: 100%;
+      width: 100%;
+      object-fit: contain;
+}
+.bcontiner{
+        margin-top: 80px;
+        margin-left: 30px;
+}
+.bbell{
+    height: 40px;
+    color: #212529;
+    width: 210px;
+    border: 2px solid black;
+    border-radius: 40px;
+    margin-left: 0px;
+    text-align: center;
+    padding-top: 10px;
+    cursor: pointer;  
+}
+.btitle{
+       font-size: 50px;
+       font-weight: 700;
+       color: #32353a;
+}
+.bpara{
+        font-size: 24px;
+        color: #212529;
+}
+.bbtn{
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: bold;
+}
+.bget{
+     background: #5d57f4;
+    display: inline-block;
+    height: 45px;
+    width: 190px;
+    padding-top: 12px;
+    text-align: center;
+    border-radius: 10px;
+ 
+}
+
+.bwatch{
+    margin-left: 40px;
+}
+.bbtn:hover{
+    background: white;
+    color: #023b6d;
+}
+#construction{
+    
+    height: 160px;
+    display: flex;
+}
+.cset{
+    flex: 1;
+    border: 2px solid rgb(223 221 253);
+    border-radius: 20px;
+    margin: 10px 45px;
+}
+.cbox1{
+
+}
+.cbox2{
+    
+}
+.cbox3{
+    
+}
+.ctitle{
+     text-align: center;
+     color: #212529;
+     margin-left: 0px;
+}
+.cpara{
+    margin-left: 80px;
+    color: #212529;
+}
+#folder{
+    height: 600px;
+   display: flex;
+    padding: 10px 60px;
+}
+.fbox{
+    height:500px;
+    flex: 1;
+}
+.left{
+}
+.right{
+    
+}
+.fcondition{
+     height: 200px;
+   margin-top: 60px;
+}
+
+.fbell{
+    color: #32353a;
+}
+.ftitle{
+    font-size: 40px;
+    font-weight: 700;
+    color: #32353a;
+}
+
+.fpara{
+   font-size: 20px;
+   color: #212529;
+}
+.fbtn:hover {
+ background: white;
+    color: #023b6d;
+}
+.fget{
+    background: #5d57f4;
+    display: inline-block;
+    height: 45px;
+    width: 190px;
+    padding-top: 12px;
+    text-align: center;
+    border-radius: 10px;
+   text-decoration: none;
+        font-size: 20px;
+        font-weight: bold;
+
+}
+.ful{
+    padding: 10px 50px;
+}
+.flist{
+    color:  #212529;
+    list-style: none;
+    margin-bottom: 10px;
+}
+.fimg3{
+    height: 300px;
+    width: 300px;
+    border-radius: 40px;
+}
+.fimg2{
+     height: 300px;
+    width: 300px;
+    margin-bottom: 10px;
+    border-radius: 40px;
+}
+.fimg1{
+    height: 600px;
+    width: 330px;
+    border-radius: 40px;
+}
+.fbox{
+    display: flex;
+    border-radius: 10px;
+}
+.fset{
+    flex: 1;
+    border-radius: 10px;
+}
+.fa-circle-check{
+    color:#5d57f4 ;
+}
+.fa-arrow-right{
+     color:white ;
+    font-size: 20px;
+}
+.fa-arrow-right:hover{
+    color: #5d57f4;
+}
+.fa-bell{
+    color: #32353a;
+}
+.fa-gear{
+    color: #32353a;
+}
+.fa-folder-open{
+      color: #32353a;
+}
+.fa-headset{
+     color: #32353a;
+}
